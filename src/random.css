@@ -29,8 +29,14 @@ margin-top: 20px;
 
 button {    
     height: 40px;    
-    background-color: #7d194f;
+    background-color: #8d3b67;
     color: white;
     border: none;
     font-size: medium;
+    border-radius: 2px;
+    width: 100px;
+}
+
+button:hover{
+background-color: #80174f;
 }
