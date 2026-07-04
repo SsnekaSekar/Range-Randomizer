@@ -1,0 +1,36 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+    width: 500px;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;   
+    background-color: #f7e4eb;
+    color: #5d122b;
+    border-radius: 5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+margin-top: 20px;
+}
+
+button {    
+    height: 40px;    
+    background-color: #7d194f;
+    color: white;
+    border: none;
+    font-size: medium;
+}
